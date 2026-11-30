@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forja - Scout Esportivo</title>
+    <link rel="stylesheet" href="./mvp_forja/CSS/style.css">
+</head>
+<body>
+
+<header>
+    <a href="#inicio" class="logo">
+            <img src="./mvp_forja/PRINTS/logo.png" alt="Logo da Forja">
+    </a>
+
+    <nav aria-label="Navegação principal">
+        <a href="#inicio">INÍCIO</a>
+        <a href="#solucoes">SOLUÇÕES</a>
+        <a href="#scout">SCOUT</a>
+        <a href="#sobre">SOBRE NÓS</a>
+        <a href="#contato">CONTATO</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- INÍCIO -->
+    <section id="inicio" class="inicio">
+        <div class="texto">
+            <p class="verde">Tecnologia e inovação</p>
+            <h1>Tecnologia que transforma possibilidades em realidade.</h1>
+
+            <div class="botoes">
+                <a class="botao" href="#sobre">Conheça a Forja</a>
+                <a class="botao contorno" href="#solucoes">Nossas soluções</a>
+            </div>
+        </div>
+
+        <div class="video-apresentacao">
+            <iframe
+                id="presentation-video"
+                title="Vídeo de apresentação da Forja"
+                allow="autoplay; encrypted-media"
+                width="560"
+                height="315"
+                referrerpolicy="strict-origin-when-cross-origin"
+                tabindex="-1"
+                style="pointer-events: none;"
+            ></iframe>
+            <div class="video-volume-control">
+                <label for="video-volume">Volume</label>
+                <input id="video-volume" type="range" min="0" max="100" step="1" value="50" aria-label="Volume do vídeo" disabled>
+                <output id="video-volume-level" for="video-volume" aria-live="polite">Carregando</output>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUÇÕES -->
+    <section id="solucoes" class="secao">
+        <p class="verde">Nossas soluções</p>
+        <h2>Produtos que impulsionam o seu próximo nível.</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Scout Esportivo</h3>
+                <p>Plataforma esportiva que utiliza dados para acompanhar o desempenho dos atletas e potencializar sua evolução.</p>
+                <a href="./mvp_métrica/pagina_inicial.html">Conheça o scout →</a>
+            </div>
+
+            <div class="card">
+                <h3>Solução 02</h3>
+                <p>Solução tecnológica desenvolvida para otimizar processos e gerar mais eficiência.</p>
+                <a href="#contato">Saiba mais →</a>
+            </div>
+
+            <div class="card">
+                <h3>Solução 03</h3>
+                <p>Ferramenta inovadora criada para gestão e análise de dados em diversos contextos.</p>
+                <a href="#contato">Saiba mais →</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SCOUT -->
+    <section id="scout" class="scout">
+        <div>
+            <p class="verde">DESTAQUE</p>
+            <h2>Scout Esportivo</h2>
+            <h3>Tecnologia aplicada ao esporte.</h3>
+            <p>
+                Transforme dados em decisões. O Scout permite acompanhar
+                o desempenho dos atletas por meio de dados e métricas
+                esportivas, facilitando a análise e a evolução.
+            </p>
+            <a class="botao" href="./mvp_métrica/pagina_inicial.html">Conheça o Scout →</a>
+        </div>
+
+        <img src="./mvp_forja/PRINTS/PRINT%203%20NOVA.png" alt="Tela de métricas e scout esportivo" loading="lazy">
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao sobre">
+        <img class="imagem-secao" src="./mvp_forja/PRINTS/PRINT%204%202.O%20sem%20logo.png" alt="Equipe e valores da Forja" loading="lazy">
+
+        <h2>Sobre nós</h2>
+        <p>
+            Somos uma equipe que utiliza tecnologia, inovação e colaboração
+            para criar soluções que ajudam pessoas e empresas a evoluir.
+        </p>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato">
+        <div>
+            <p class="verde">VAMOS CONVERSAR?</p>
+            <h2>Vamos conversar?</h2>
+            <p>
+                Tem alguma dúvida, sugestão ou quer saber mais sobre a FORJA?
+                Entre em contato com nossa equipe.
+            </p>
+
+            <p><strong>E-mail:</strong> <a href="mailto:contato@forja.com">contato@forja.com</a></p>
+            <p><strong>Telefone:</strong> <a href="tel:+5511987654321">(11) 98765-4321</a></p>
+        </div>
+
+        <form>
+            <input type="text" name="nome" placeholder="Nome*" autocomplete="name" aria-label="Nome" required>
+            <input type="email" name="email" placeholder="E-mail*" autocomplete="email" aria-label="E-mail" required>
+            <textarea name="mensagem" placeholder="Mensagem*" rows="5" aria-label="Mensagem" required></textarea>
+            <button type="submit">Enviar mensagem →</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>FORJA © 2026 - Tecnologia e inovação</p>
+    <a href="#inicio">Voltar ao início ↑</a>
+</footer>
+
+<script>
+    (() => {
+        const videoId = '6sovTUnNSWY';
+        const videoFrame = document.getElementById('presentation-video');
+        const volumeSlider = document.getElementById('video-volume');
+        const volumeLevel = document.getElementById('video-volume-level');
+        const playerUrl = new URL(`https://www.youtube.com/embed/${videoId}`);
+        const playerParameters = new URLSearchParams({
+            autoplay: '1',
+            loop: '1',
+            playlist: videoId,
+            controls: '0',
+            disablekb: '1',
+            fs: '0',
+            rel: '0',
+            iv_load_policy: '3',
+            playsinline: '1',
+            enablejsapi: '1'
+        });
+
+        if (window.location.origin !== 'null') {
+            playerParameters.set('origin', window.location.origin);
+        }
+
+        playerUrl.search = playerParameters.toString();
+        videoFrame.src = playerUrl.toString();
+
+        let player;
+        const updateVolumeLevel = (volume, muted) => {
+            volumeLevel.textContent = muted || volume === 0 ? 'Mudo' : `${volume}%`;
+        };
+        const applyVolume = () => {
+            const volume = Number(volumeSlider.value);
+            player.setVolume(volume);
+            if (volume === 0) {
+                player.mute();
+            } else {
+                player.unMute();
+                player.playVideo();
+            }
+            updateVolumeLevel(volume, volume === 0);
+        };
+
+        window.onYouTubeIframeAPIReady = function () {
+            player = new YT.Player(videoFrame, {
+                events: {
+                    onReady: event => {
+                        const volume = event.target.getVolume();
+                        volumeSlider.value = String(volume);
+                        updateVolumeLevel(volume, event.target.isMuted());
+                        volumeSlider.disabled = false;
+                    },
+                    onAutoplayBlocked: () => {
+                        volumeLevel.textContent = 'Use o volume';
+                    },
+                    onError: event => {
+                        volumeSlider.disabled = true;
+                        volumeLevel.textContent = 'Indisponível';
+                        console.error('Não foi possível carregar o vídeo do YouTube.', event.data);
+                    }
+                }
+            });
+        };
+
+        volumeSlider.addEventListener('input', applyVolume);
+        volumeSlider.addEventListener('pointerdown', () => {
+            if (player && Number(volumeSlider.value) > 0) {
+                applyVolume();
+            }
+        });
+
+        const youtubeApi = document.createElement('script');
+        youtubeApi.src = 'https://www.youtube.com/iframe_api';
+        youtubeApi.onerror = () => {
+            volumeSlider.disabled = true;
+            volumeLevel.textContent = 'Indisponível';
+            console.error('Não foi possível carregar a API do YouTube.');
+        };
+        document.head.appendChild(youtubeApi);
+    })();
+</script>
+
+</body>
+</html>
